@@ -167,3 +167,11 @@ footer .also{opacity:.85}footer .also a{color:inherit}
  .navopen .top nav .btn{display:none}
 }
 @media(max-width:360px){.mob .btn.mbook{display:none}}
+@media(max-width:760px){
+ .top{gap:12px}
+ .logo b{font-size:22px;white-space:nowrap}
+ .logo span{font-size:11px;letter-spacing:1.4px}
+ .mob{flex-shrink:0;margin-left:auto}
+ .navopen .top .logo{flex:1 1 auto}
+ .navopen .top nav{order:3;flex-basis:100%}
+}
