@@ -121,3 +121,12 @@ footer a{color:#E8DCCB}
 @media(max-width:640px){.strip{grid-template-columns:minmax(0,1fr)}.strip .photo{aspect-ratio:4/3}}
 nav{font-size:15px}
 .label{letter-spacing:.3px}
+
+/* reviews + footer links */
+.stars{color:#4F3E31}.stars span{color:#7A5C45;letter-spacing:2px;margin-right:6px}
+.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:40px}
+@media(max-width:760px){.revs{grid-template-columns:minmax(0,1fr)}}
+.rev{margin:0;border-top:1px solid #A88D70;padding-top:22px}
+.rev blockquote{margin:0;font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-size:21px;line-height:1.45;color:#3B2F26}
+.rev figcaption{margin-top:12px;font-size:15px;color:#5A4738}
+footer .also{opacity:.85}footer .also a{color:inherit}
